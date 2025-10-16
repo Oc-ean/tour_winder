@@ -1,16 +1,33 @@
-# tour_winder
+# Tour Winder
 
-A new Flutter project.
+A simple Flutter app for learning and practicing Riverpod.
 
-## Getting Started
+# 🧠 Learning Goals
 
-This project is a starting point for a Flutter application.
+State management using Riverpod
 
-A few resources to get you started if this is your first Flutter project:
+Local data persistence with Hive
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter UI animations
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# 🎨 Design
+
+Design by Mohammad Ali
+[View on Figma](https://www.figma.com/@maliux)
+ 
+# 🚀 Features
+
+Full CRUD operations using Hive (local storage)
+
+Clean UI with smooth animations
+
+Built with best practices for scalable Flutter development
+
+# 📷 ScreenShots
+
+
+<img src="screenshots/splash.png" width="200"/>        <img src="screenshots/sign_up.png" width="200"/>
+
+<img src="screenshots/home.png" width="200"/>      <img src="screenshots/add_tour.png" width="200"/>
+
+<img src="screenshots/tour_details.png" width="200"/>
