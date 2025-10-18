@@ -31,3 +31,7 @@ Built with best practices for scalable Flutter development
 <img src="screenshots/home.png" width="200"/>      <img src="screenshots/add_tour.png" width="200"/>
 
 <img src="screenshots/tour_details.png" width="200"/>
+
+## 🤓 Author(s)
+**Micheal Olatunbosun**
+
